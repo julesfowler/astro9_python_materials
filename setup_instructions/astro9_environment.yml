@@ -1,0 +1,22 @@
+name: astro9
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - astropy
+  - ipykernel
+  - ipython
+  - jupyter
+  - matplotlib
+  - nb_conda_kernels
+  - numba
+  - numpy
+  - pandas
+  - pillow 
+  - pytest 
+  - requests 
+  - scikit-learn
+  - scipy
+  - setuptools
+  - yt
+prefix: /opt/anaconda3/envs/astro9
